@@ -1,8 +1,10 @@
 Here is a hopefully up to date list of all the information which can currently be provided from different mods. 
 
-## Mod's Supported
+## Mod Support
 * [Minecraft](https://github.com/SonarSonic/Practical-Logistics-2/wiki/Mods-Supported#vanilla)
 * [Practical Logistics](https://github.com/SonarSonic/Practical-Logistics-2/wiki/Mods-Supported#practical-logistics)
+* 
+
 
 ## Minecraft
 
@@ -71,3 +73,34 @@ Here is a hopefully up to date list of all the information which can currently b
 * Progress Time - The current progress of the current item in ticks.
 * Cool Down - The current cool down time in ticks.
 * Cool Down Time - The time required for the hammer to cool down in ticks.
+
+## Calculator
+
+#### Greenhouses
+* Tier - The greenhouse's tier ( Basic, Advanced, Flawless)
+* Carbon Levels - The greenhouse's current carbon level.
+* Oxygen Levels - The greenhouse's current oxygen level.
+* Max Gas Level - The maximum carbon/oxygen level.
+* Plants Harvested - The amount of plants harvested. (flawless only)
+* Plants Grown - The amount of plants grown. (flawless only)
+
+#### Processing Machines (Stone Seperator, Reinforced Furnace etc.)
+* Current Process Time - The progress of the current process in ticks.
+* Process Time - The current time required to complete a process in ticks.
+* Base Process Time - The time required to complete a process without upgrades in ticks.
+* Energy Usage - The current energy usage in rf/t.
+
+#### Extractors
+* Item Level - The current item (e.g. starch, redstone, glowstone) level
+* Max Item Level - The max item level.
+
+
+#### Hunger Processor
+* Hunger Points - Current hunger points stored
+
+#### Health Processor
+* Health Points - Current health points stored
+
+#### Teleporters
+* Name - The Teleporter's link name
+* Teleport ID - The Teleporter's ID.
