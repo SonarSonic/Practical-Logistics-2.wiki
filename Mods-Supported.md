@@ -1,7 +1,7 @@
 Here is a hopefully up to date list of all the information which can currently be provided from different mods. 
 
 **Mod's Supported**
-* 
+* [Vanilla](https://github.com/SonarSonic/Practical-Logistics-2/wiki/Mods-Supported#vanilla)
 
 ## Vanilla
 
