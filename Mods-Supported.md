@@ -1,7 +1,8 @@
 Here is a hopefully up to date list of all the information which can currently be provided from different mods. 
 
-**Mod's Supported**
+## Mod's Supported
 * [Vanilla](https://github.com/SonarSonic/Practical-Logistics-2/wiki/Mods-Supported#vanilla)
+* [Practical Logistics](https://github.com/SonarSonic/Practical-Logistics-2/wiki/Mods-Supported#practical_logistics)
 
 ## Vanilla
 
@@ -63,3 +64,10 @@ Here is a hopefully up to date list of all the information which can currently b
 * Temperature - The block's temperature value
 * Viscosity - The block's Viscosity value
 
+## Practical Logistics
+
+#### Forging Hammer
+* Process Speed - How long the hammer takes to process an item in ticks.
+* Progress Time - The current progress of the current item in ticks.
+* Cool Down - The current cool down time in ticks.
+* Cool Down Time - The time required for the hammer to cool down in ticks.
