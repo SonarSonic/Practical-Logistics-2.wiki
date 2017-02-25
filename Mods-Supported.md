@@ -5,6 +5,19 @@ Here is a hopefully up to date list of all the information which can currently b
 * [Practical Logistics](https://github.com/SonarSonic/Practical-Logistics-2/wiki/Mods-Supported#practical-logistics)
 * 
 
+## Inventory Support
+* Forge Item Handler Integration
+* IInventory Integration
+* Deep Storage Unit Integration
+* Storage Drawers Integration
+* Storage Chamber Integration
+
+## Energy Suppport
+* Forge Energy Integration
+* Tesla Energy Integration
+* RF Energy Integration
+* Sonar Energy Integration
+* EU Energy Integration
 
 ## Minecraft
 
