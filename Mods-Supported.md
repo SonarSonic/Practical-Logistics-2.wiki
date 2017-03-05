@@ -11,6 +11,13 @@ Here is a hopefully up to date list of all the information which can currently b
 * Deep Storage Unit Integration
 * Storage Drawers Integration
 * Storage Chamber Integration
+* Refined Storage Integration
+* Applied Energistics 2 Integration
+
+## Fluid Support
+* Forge Fluid Handler Integration
+* Refined Storage Integration
+* Applied Energistics 2 Integration
 
 ## Energy Suppport
 * Forge Energy Integration
